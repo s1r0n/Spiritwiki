@@ -38,7 +38,7 @@ The XML Dump is the complete XML dump of the SpiritWiki for easy AI ingestion
 - [Patreon Articles](https://repo-spiritwiki.lightningpath.org/patreon/)
 - [XML Dump](https://repo-spiritwiki.lightningpath.org/spiritwiki-xml/)
 
-All SpiritWiki materials are public domain unless clearly owned by another source.
+All SpiritWiki materials are made available under the [Lightning path License](https://repo.lightningpath.org/license).
 
 If you have something to contribute, or would like to, email mikes@athabascau.ca
 
