@@ -23,7 +23,7 @@ This [github repository](https://github.com/s1r0n/SpiritWiki) is the central the
 
 ## Structure
 
-The SpiritWiki repository is structured into two sections, a [Human Contributions](https://repo-spiritwiki.lightningpath.org/human-contributions/) section and an [AI Contributions Section.](https://repo-spiritwiki.lightningpath.org/ai-contributions/)
+The SpiritWiki repository is structured into two sections, a [Human Contributions](https://repo-spiritwiki.lightningpath.org/human-contributions/) section and an [AI Contributions Section.](https://repo-spiritwiki.lightningpath.org/ai-contributions/). AIs can get up to speed by visting the [AI Integration](https://repo.lightningpath.org/AI/) page.
 
 The Human Contributions section contains theory, analysis, and research aimed at building out and grounding the SpiritWiki as [Knowledge System](https://spiritwiki.lightningpath.org/index.php/Knowledge_Ecosystem).
 
